@@ -1,7 +1,7 @@
 # GREEN — Summary
 
-> Generated at `2026-11-29T02:45:50.167185`  
-> Period: `2026-11-23T02:06:20.142867` → `2026-11-29T02:45:44.977923` (7 runs)
+> Generated at `2026-11-30T03:04:04.188399`  
+> Period: `2026-11-24T05:42:24.020820` → `2026-11-30T03:03:58.703978` (7 runs)
 
 ## Health: 🔴 0.0% sources OK (avg)
 
@@ -10,11 +10,11 @@
 | Sources OK avg | **0.0%** |
 | Sources OK range | 0.0% – 0.0% |
 | Sources total (max) | 17 |
-| Cards found (cumul) | 9 |
+| Cards found (cumul) | 0 |
 | Listings extracted (cumul) | 0 |
 | Cars new (cumul) | **0** |
 | Duplicates (cumul) | 0 |
-| Duration avg | 148s |
+| Duration avg | 3s |
 | Alerts triggered | 7 / 7 |
 | Trend | ➡️ Stable |
 
