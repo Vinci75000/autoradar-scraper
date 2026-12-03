@@ -1,9 +1,9 @@
 {
   "batch": "green",
-  "generated_at": "2026-12-02T17:10:40.377997",
+  "generated_at": "2026-12-03T21:17:27.507039",
   "runs_analyzed": 7,
-  "period_start": "2026-11-26T03:52:40.779633",
-  "period_end": "2026-12-02T17:10:00.135506",
+  "period_start": "2026-11-27T03:54:14.678359",
+  "period_end": "2026-12-03T21:16:53.984111",
   "sources_total_max": 17,
   "sources_ok_pct_avg": 0.0,
   "sources_ok_pct_min": 0.0,
