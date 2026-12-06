@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T03:15:30.775501",
+  "timestamp": "2026-12-06T02:55:18.346970",
   "batch": "green",
   "sources_total": 17,
   "sources_ok": 0,
@@ -11,5 +11,5 @@
   "duration_sec": 1.9000000000000006,
   "threshold_pct": 50,
   "alert": true,
-  "report_path": "reports/green/green_20261205_031530.md"
+  "report_path": "reports/green/green_20261206_025518.md"
 }
