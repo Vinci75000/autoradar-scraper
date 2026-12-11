@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T01:56:54.489690",
+  "timestamp": "2026-12-11T04:58:30.855630",
   "batch": "dealers",
   "sources_total": 18,
   "sources_ok": 0,
@@ -8,8 +8,8 @@
   "listings_extracted": 0,
   "new_in_db": 0,
   "duplicates": 0,
-  "duration_sec": 2.3000000000000007,
+  "duration_sec": 3.600000000000001,
   "threshold_pct": 50,
   "alert": true,
-  "report_path": "reports/dealers/dealers_20261210_015654.md"
+  "report_path": "reports/dealers/dealers_20261211_045830.md"
 }
