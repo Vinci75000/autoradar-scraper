@@ -1,7 +1,7 @@
 # YELLOW — Summary
 
-> Generated at `2026-12-16T00:01:32.486837`  
-> Period: `2026-12-09T17:37:51.833370` → `2026-12-16T00:00:40.356728` (7 runs)
+> Generated at `2026-12-16T15:07:34.678795`  
+> Period: `2026-12-10T19:13:08.554221` → `2026-12-16T15:07:01.479128` (7 runs)
 
 ## Health: 🔴 0.0% sources OK (avg)
 
@@ -14,7 +14,7 @@
 | Listings extracted (cumul) | 0 |
 | Cars new (cumul) | **0** |
 | Duplicates (cumul) | 0 |
-| Duration avg | 4s |
+| Duration avg | 3s |
 | Alerts triggered | 7 / 7 |
 | Trend | ➡️ Stable |
 
