@@ -1,6 +1,6 @@
 # AutoRadar — Batch GREEN Report
 
-**Date :** 2026-12-16 09:40:38 UTC
+**Date :** 2026-12-17 02:00:05 UTC
 **Description :** Sources collection / niche (faible risque)
 **Sources testées :** 17
 **Sources OK :** 0/17 (0.0%)
