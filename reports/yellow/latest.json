@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T10:45:47.910856",
+  "timestamp": "2026-12-18T10:19:33.208077",
   "batch": "yellow",
   "sources_total": 20,
   "sources_ok": 0,
@@ -8,8 +8,8 @@
   "listings_extracted": 0,
   "new_in_db": 0,
   "duplicates": 0,
-  "duration_sec": 4.100000000000001,
+  "duration_sec": 2.1000000000000005,
   "threshold_pct": 50,
   "alert": true,
-  "report_path": "reports/yellow/yellow_20261217_104547.md"
+  "report_path": "reports/yellow/yellow_20261218_101933.md"
 }
