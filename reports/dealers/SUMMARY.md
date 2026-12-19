@@ -1,7 +1,7 @@
 # DEALERS — Summary
 
-> Generated at `2026-12-18T17:05:27.319763`  
-> Period: `2026-12-15T09:06:29.228373` → `2026-12-18T17:04:38.510805` (7 runs)
+> Generated at `2026-12-19T03:02:40.360207`  
+> Period: `2026-12-16T05:22:57.030216` → `2026-12-19T03:02:02.778180` (7 runs)
 
 ## Health: 🔴 0.0% sources OK (avg)
 
@@ -14,7 +14,7 @@
 | Listings extracted (cumul) | 0 |
 | Cars new (cumul) | **0** |
 | Duplicates (cumul) | 0 |
-| Duration avg | 2s |
+| Duration avg | 3s |
 | Alerts triggered | 7 / 7 |
 | Trend | ➡️ Stable |
 
