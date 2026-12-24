@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T04:03:15.143692",
+  "timestamp": "2026-12-24T18:03:17.103419",
   "batch": "dealers",
   "sources_total": 18,
   "sources_ok": 0,
@@ -11,5 +11,5 @@
   "duration_sec": 3.600000000000001,
   "threshold_pct": 50,
   "alert": true,
-  "report_path": "reports/dealers/dealers_20261224_040315.md"
+  "report_path": "reports/dealers/dealers_20261224_180317.md"
 }
