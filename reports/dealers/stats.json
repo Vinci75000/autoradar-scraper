@@ -1,9 +1,9 @@
 {
   "batch": "dealers",
-  "generated_at": "2026-12-24T18:03:47.416482",
+  "generated_at": "2026-12-25T03:50:40.092898",
   "runs_analyzed": 7,
-  "period_start": "2026-12-21T20:34:12.724756",
-  "period_end": "2026-12-24T18:03:17.103419",
+  "period_start": "2026-12-22T04:49:34.891437",
+  "period_end": "2026-12-25T03:50:10.223572",
   "sources_total_max": 18,
   "sources_ok_pct_avg": 0.0,
   "sources_ok_pct_min": 0.0,
