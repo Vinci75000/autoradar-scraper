@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T01:58:09.324191",
+  "timestamp": "2026-12-27T01:08:01.543777",
   "batch": "green",
   "sources_total": 17,
   "sources_ok": 0,
@@ -8,8 +8,8 @@
   "listings_extracted": 0,
   "new_in_db": 0,
   "duplicates": 0,
-  "duration_sec": 3.500000000000001,
+  "duration_sec": 3.400000000000001,
   "threshold_pct": 50,
   "alert": true,
-  "report_path": "reports/green/green_20261226_015809.md"
+  "report_path": "reports/green/green_20261227_010801.md"
 }
