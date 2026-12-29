@@ -1,9 +1,9 @@
 {
   "batch": "dealers",
-  "generated_at": "2026-12-28T21:49:22.381332",
+  "generated_at": "2026-12-29T05:16:10.967778",
   "runs_analyzed": 7,
-  "period_start": "2026-12-25T18:03:48.031330",
-  "period_end": "2026-12-28T21:48:48.403259",
+  "period_start": "2026-12-26T03:47:42.417551",
+  "period_end": "2026-12-29T05:15:47.879071",
   "sources_total_max": 18,
   "sources_ok_pct_avg": 0.0,
   "sources_ok_pct_min": 0.0,
@@ -12,7 +12,7 @@
   "listings_extracted_total": 0,
   "cars_new_total": 0,
   "duplicates_total": 0,
-  "duration_avg_sec": 3.0,
+  "duration_avg_sec": 3.2,
   "alerts_triggered": 7,
   "trend": "stable"
 }
