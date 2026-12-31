@@ -1,9 +1,9 @@
 {
   "batch": "green",
-  "generated_at": "2026-12-30T02:22:43.037020",
+  "generated_at": "2026-12-31T02:05:34.471461",
   "runs_analyzed": 7,
-  "period_start": "2026-12-24T02:08:35.486600",
-  "period_end": "2026-12-30T02:22:16.182557",
+  "period_start": "2026-12-25T02:01:59.720540",
+  "period_end": "2026-12-31T02:05:02.713711",
   "sources_total_max": 17,
   "sources_ok_pct_avg": 0.0,
   "sources_ok_pct_min": 0.0,
@@ -12,7 +12,7 @@
   "listings_extracted_total": 0,
   "cars_new_total": 0,
   "duplicates_total": 0,
-  "duration_avg_sec": 2.7,
+  "duration_avg_sec": 3.0,
   "alerts_triggered": 7,
   "trend": "stable"
 }
